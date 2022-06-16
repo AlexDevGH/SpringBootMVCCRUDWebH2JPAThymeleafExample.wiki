@@ -1,0 +1,1 @@
+Welcome to the SpringBootMVCCRUDWebH2JPAThymeleafExample wiki!
